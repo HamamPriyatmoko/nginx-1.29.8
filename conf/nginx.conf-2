@@ -1,0 +1,19 @@
+ Ini disebut context Http
+http {
+    Ini juga disebut context tp didalam context
+    server {
+        Ini disebut directive atau baris perintah
+        dan "listen" ini berfungsi untuk mendengarkan request
+        listen 1000
+
+        ini juga context locationnn
+        yang dimana berfungsi untuk menyediakan route jika ada
+        request masuk dengan path tertentu dan akan serve apapun yang kita beri
+        instruksinya
+        location /notfound {
+            Root berfungsi untuk serve file yang kita inginkan
+            gunakan path untuk serve filenya
+            root C:\nginx-1.29.8\nginx-1.29.8\html
+        }
+    }
+}
