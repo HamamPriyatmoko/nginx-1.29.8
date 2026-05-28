@@ -81,3 +81,21 @@ ginx-1.29.8\html/notfound" failed (123: The filename, directory name, or volume 
 2026/05/28 12:38:02 [error] 18852#22936: *4 CreateFile() "C:\nginx-1.29.8\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
 2026/05/28 12:38:03 [error] 18852#22936: *4 CreateFile() "C:\nginx-1.29.8\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
 2026/05/28 12:38:03 [error] 18852#22936: *4 CreateFile() "C:\nginx-1.29.8\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:46:42 [notice] 24260#26460: signal process started
+2026/05/28 12:56:17 [error] 8256#25004: *5 CreateFile() "C:\nginx-1.29.8/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /favicon.ico HTTP/1.1", host: "localhost:1000", referrer: "http://localhost:1000/"
+2026/05/28 12:56:24 [error] 8256#25004: *5 connect() failed (10061: No connection could be made because the target machine actively refused it) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", upstream: "http://127.0.0.1:4000/backend", host: "localhost:1000"
+2026/05/28 12:56:37 [notice] 18500#25836: signal process started
+2026/05/28 12:56:41 [error] 8256#25004: *6 connect() failed (10061: No connection could be made because the target machine actively refused it) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", upstream: "http://127.0.0.1:4000/backend", host: "localhost:1000"
+2026/05/28 12:57:56 [notice] 21708#11504: signal process started
+2026/05/28 12:57:58 [error] 22440#25044: *13 CreateFile() "C:\nginx-1.29.8/http://localhost:3000/api/movies" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend/api/movies HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:57:59 [error] 22440#25044: *13 CreateFile() "C:\nginx-1.29.8/http://localhost:3000/api/movies" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend/api/movies HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:58:02 [error] 22440#25044: *13 CreateFile() "C:\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:58:24 [notice] 14568#24232: signal process started
+2026/05/28 12:58:26 [error] 22440#25044: *14 CreateFile() "C:\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:58:26 [error] 22440#25044: *15 CreateFile() "C:\nginx-1.29.8/http://localhost:3000" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:59:27 [notice] 16080#14568: signal process started
+2026/05/28 12:59:30 [error] 11764#2060: *22 CreateFile() "C:\nginx-1.29.8/html/backend" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 12:59:31 [error] 11764#2060: *22 CreateFile() "C:\nginx-1.29.8/html/backend" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: , request: "GET /backend HTTP/1.1", host: "localhost:1000"
+2026/05/28 13:00:19 [notice] 25192#3376: signal process started
+2026/05/28 13:04:22 [error] 14508#24664: *28 CreateFile() "C:\nginx-1.29.8/html/api/movies" failed (3: The system cannot find the path specified), client: 127.0.0.1, server: , request: "GET /api/movies HTTP/1.1", host: "localhost:1000"
+2026/05/28 13:07:47 [notice] 14524#20920: signal process started
